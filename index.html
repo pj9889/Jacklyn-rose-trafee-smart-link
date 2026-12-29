@@ -1,346 +1,145 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Locanto Exclusive - Australia Dating</title>
-    <link rel="icon" type="image/webp" href="locantof1.webp">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body, html {
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background-color: #050505;
-            color: #fff;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        /* ব্যাকগ্রাউন্ড স্লাইডার */
-        .bg-slider {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 1;
-        }
-        .bg-slide {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            background-size: cover;
-            background-position: center;
-            opacity: 0;
-            transform: scale(1);
-            transition: opacity 0.8s ease-in-out, transform 4s linear;
-        }
-        .bg-slide.active {
-            opacity: 1;
-            transform: scale(1.08);
-        }
+  <!-- ✅ Title (Locanto post details Funxcum) -->
+  <title>LOCANTO post details Funxcum</title>
 
-        /* আধুনিক ওভারলে */
-        .overlay {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: radial-gradient(circle, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.85) 90%);
-            z-index: 2;
-        }
+  <!-- ✅ SEO Meta -->
+  <meta name="description" content="LOCANTO post details Funxcum - Find Locanto post details and information for Australia.">
+  <meta name="keywords" content="locanto post details, funxcum, locanto australia, aux funxcum, locanto au">
+  <meta name="robots" content="index, follow">
 
-        /* টপ অস্ট্রেলিয়ান লাইভ ট্রাফিকের স্ট্রিপ */
-        .top-bar {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            background: rgba(229, 9, 20, 0.9);
-            color: #fff;
-            text-align: center;
-            padding: 8px 12px;
-            font-size: 0.85rem;
-            font-weight: bold;
-            letter-spacing: 0.5px;
-            z-index: 10;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 8px;
-        }
-        .live-dot {
-            width: 9px;
-            height: 9px;
-            background-color: #00ff66;
-            border-radius: 50%;
-            display: inline-block;
-            animation: pulseDot 1.2s infinite;
-        }
+  <!-- ✅ Australia Targeting -->
+  <meta name="geo.region" content="AU">
+  <meta name="geo.placename" content="Australia">
 
-        /* কন্টেন্ট কন্টেইনার */
-        .content-container {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 3;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 50px 20px 20px 20px;
-        }
+  <!-- ✅ Favicon -->
+  <link rel="icon" type="image/png" href="/funxcum.png">
+  <link rel="apple-touch-icon" href="/funxcum.png">
 
-        /* লোগো ও পাওয়ারড বাই */
-        .logo-container {
-            width: 100%;
-            max-width: 480px;
-            margin-bottom: 15px;
-        }
-        .logo-container img {
-            width: 85%;
-            max-width: 380px;
-            height: auto;
-            display: block;
-            margin: 0 auto;
-            filter: drop-shadow(0 4px 15px rgba(255, 255, 255, 0.3));
-        }
-        .powered-by {
-            font-size: 1.1rem;
-            color: rgba(255, 255, 255, 0.95);
-            margin-top: 8px;
-            font-weight: 700;
-            letter-spacing: 1px;
-            text-shadow: 0 2px 4px rgba(0,0,0,0.9);
-        }
-        .locanto-text {
-            font-weight: 900;
-            font-style: italic;
-        }
-        .lo-dark-blue { color: #2162d4; }
-        .can-vibrant-orange { color: #f26522; }
-        .to-reddish-orange { color: #e63946; }
+  <!-- ✅ Site Name (Google Search-এ দেখানোর জন্য) -->
+  <meta property="og:site_name" content="Funxcum Locanto">
 
-        /* টেক্সট ডিজাইন */
-        .headline-box {
-            background: rgba(0, 0, 0, 0.45);
-            backdrop-filter: blur(8px);
-            padding: 15px 25px;
-            border-radius: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-            margin-bottom: 20px;
-            max-width: 550px;
-            width: 100%;
-        }
-        .text-line {
-            font-weight: 900;
-            text-transform: uppercase;
-            line-height: 1.15;
-            letter-spacing: 1.5px;
-        }
-        .text-many-holes {
-            font-size: clamp(2rem, 6vw, 3.8rem);
-            color: #ffffff;
-            text-shadow: 0 0 12px #ff0055, 0 0 25px #ff0055;
-            margin-bottom: 5px;
-        }
-        .text-waiting {
-            font-size: clamp(1.5rem, 4.5vw, 2.8rem);
-            color: #00f0ff;
-            text-shadow: 0 0 10px #00f0ff;
-            margin-bottom: 8px;
-        }
-        .text-free {
-            font-size: clamp(2.5rem, 8vw, 4.8rem);
-            color: #39ff14;
-            text-shadow: 0 0 15px #39ff14, 0 0 35px #39ff14;
-            margin-top: 5px;
-        }
+  <!-- ✅ Open Graph -->
+  <meta property="og:title" content="LOCANTO post details Funxcum">
+  <meta property="og:description" content="LOCANTO post details Funxcum - Find Locanto post details and information for Australia.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aux.funxcum.com/">
+  <meta property="og:image" content="https://aux.funxcum.com/funxcum.png">
 
-        /* সাব-লোকেশন নোটিশ (অস্ট্রেলিয়ান ট্রাফিকের জন্য) */
-        .location-tag {
-            font-size: 0.95rem;
-            color: #ffeb3b;
-            font-weight: 600;
-            margin-bottom: 15px;
-            text-shadow: 0 1px 3px #000;
-        }
+  <!-- ✅ Canonical + hreflang -->
+  <link rel="canonical" href="https://aux.funxcum.com/">
+  <link rel="alternate" hreflang="en-AU" href="https://aux.funxcum.com/">
 
-        /* বাটন স্টাইল */
-        .cta-button {
-            display: inline-block;
-            text-decoration: none;
-            padding: 16px 45px;
-            font-size: clamp(1.4rem, 4.5vw, 2.2rem);
-            font-weight: 900;
-            text-transform: uppercase;
-            color: #000;
-            background: linear-gradient(135deg, #ffe600 0%, #ffaa00 100%);
-            border-radius: 50px;
-            box-shadow: 0 0 25px rgba(255, 204, 0, 0.8), inset 0 0 10px rgba(255,255,255,0.8);
-            cursor: pointer;
-            border: none;
-            position: relative;
-            z-index: 10;
-            transition: all 0.2s ease;
-            animation: pulseNudge 1.4s infinite ease-in-out;
-        }
-        .cta-button:active {
-            transform: scale(0.96);
-        }
+  <!-- ✅ WebSite Structured Data (Site Name) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Funxcum Locanto",
+    "alternateName": "Funxcum",
+    "url": "https://aux.funxcum.com/"
+  }
+  </script>
 
-        /* ক্লিক লোডিং ইফেক্ট */
-        .cta-button.clicked {
-            background: #e60000;
-            color: #fff;
-            box-shadow: 0 0 30px #e60000;
-            animation: none;
-            pointer-events: none;
-        }
-
-        /* বাফারিং সার্ভিস */
-        .loader-wrapper {
-            display: none;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            margin-top: 15px;
-        }
-        .fake-buffer {
-            width: 50px;
-            height: 50px;
-            border: 5px solid rgba(255,255,255,0.2);
-            border-top: 5px solid #ff0055;
-            border-radius: 50%;
-            animation: spin 0.7s linear infinite;
-        }
-        .loading-text {
-            color: #fff;
-            font-size: 1.1rem;
-            font-weight: bold;
-            margin-top: 12px;
-            letter-spacing: 0.5px;
-        }
-
-        .buffer-active {
-            display: flex !important;
-        }
-
-        /* অ্যানিমেশনসমূহ */
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
-        @keyframes pulseDot {
-            0% { opacity: 0.3; transform: scale(0.9); }
-            50% { opacity: 1; transform: scale(1.2); }
-            100% { opacity: 0.3; transform: scale(0.9); }
-        }
-        @keyframes pulseNudge {
-            0% { transform: scale(1); box-shadow: 0 0 20px rgba(255, 204, 0, 0.7); }
-            50% { transform: scale(1.06); box-shadow: 0 0 35px rgba(255, 230, 0, 1); }
-            100% { transform: scale(1); box-shadow: 0 0 20px rgba(255, 204, 0, 0.7); }
-        }
-    </style>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #0b1020;
+      color: #e6edf3;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+    .card {
+      max-width: 700px;
+      width: 100%;
+      background: #131a2e;
+      border: 1px solid #2a3550;
+      border-radius: 16px;
+      padding: 40px 28px;
+      box-shadow: 0 12px 48px rgba(0,0,0,0.5);
+    }
+    .logo {
+      width: 96px;
+      height: 96px;
+      border-radius: 20px;
+      object-fit: cover;
+      margin-bottom: 24px;
+      border: 2px solid #00b3ff;
+    }
+    h1 {
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    h1 span { color: #00b3ff; }
+    .badge {
+      display: inline-block;
+      background: #00875a;
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      letter-spacing: 0.4px;
+    }
+    p {
+      font-size: 1rem;
+      color: #9aa7bd;
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+    .locanto-note {
+      background: #0b1020;
+      border: 1px dashed #2a3550;
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: #c9d1d9;
+    }
+    .locanto-note strong { color: #00b3ff; }
+    .footer {
+      margin-top: 28px;
+      font-size: 0.8rem;
+      color: #6e7a91;
+    }
+  </style>
 </head>
 <body>
+  <main class="card">
 
-    <!-- লাইভ নোটিফিকেশন বার (Australia Specific) -->
-    <div class="top-bar">
-        <span class="live-dot"></span>
-        <span id="liveStatus">AUSTRALIA: 14 Escorts Active Near You Right Now</span>
+    <!-- ✅ Logo -->
+    <img src="/funxcum.png" alt="Funxcum Logo" class="logo" onerror="this.style.display='none'">
+
+    <!-- ✅ Australia + Locanto Badge -->
+    <div class="badge">AUSTRALIA • LOCANTO RELATED</div>
+
+    <!-- ✅ Main Headline -->
+    <h1><span>LOCANTO</span> post details Funxcum</h1>
+
+    <p>Welcome to Funxcum. This page is related to Locanto post details and information for Australia.</p>
+
+    <div class="locanto-note">
+      <strong>Locanto Connection:</strong> Funxcum is a Locanto-related information page for Australian visitors.
+      If you are looking for Locanto post details in Australia, you are on the right page.
     </div>
 
-    <!-- ব্যাকগ্রাউন্ড ইমেজ স্লাইডার -->
-    <div class="bg-slider">
-        <div class="bg-slide active" style="background-image: url('ki1.webp');"></div>
-        <div class="bg-slide" style="background-image: url('ki2.webp');"></div>
-        <div class="bg-slide" style="background-image: url('ki3.webp');"></div>
-        <div class="bg-slide" style="background-image: url('ki4.webp');"></div>
-        <div class="bg-slide" style="background-image: url('ki5.webp');"></div>
-    </div>
+    <p style="margin-top:20px;">More details will be updated soon.</p>
 
-    <div class="overlay"></div>
-
-    <div class="content-container">
-        <!-- লোগো -->
-        <div class="logo-container">
-            <img src="lgd1.webp" alt="Locanto Logo">
-            <div class="powered-by">
-                Powered by 
-                <span class="locanto-text">
-                    <span class="lo-dark-blue">L</span><span class="lo-dark-blue">o</span><span class="can-vibrant-orange">c</span><span class="can-vibrant-orange">a</span><span class="can-vibrant-orange">n</span><span class="to-reddish-orange">t</span><span class="to-reddish-orange">o</span>
-                </span>
-            </div>
-        </div>
-
-        <!-- মেইন টেক্সট বক্স -->
-        <div class="headline-box">
-            <h1 class="text-line text-many-holes">MANY HOLES</h1>
-            <h2 class="text-line text-waiting">WAITING FOR YOU</h2>
-            <div class="text-line text-free">100% FREE</div>
-        </div>
-
-        <div class="location-tag">🔥 No Credit Card Required • Instant Match in Australia</div>
-
-        <!-- বাটন -->
-        <button id="ctaBtn" class="cta-button">GET A HOLE NOW</button>
-
-        <!-- লোডার -->
-        <div id="loaderWrapper" class="loader-wrapper">
-            <div class="fake-buffer"></div>
-            <div class="loading-text">Loading Free Registration Page...</div>
-        </div>
-    </div>
-
-    <script>
-        // অফার অ্যাফিলিয়েট লিংক
-        const affiliateLink = "https://c4tpbrw.balancedhonesty.org/wccm5xm?s1=lllll&cid=lllll";
-
-        // ব্যাকগ্রাউন্ড অটো স্লাইডার
-        const slides = document.querySelectorAll('.bg-slide');
-        let currentSlide = 0;
-
-        setInterval(() => {
-            slides[currentSlide].classList.remove('active');
-            currentSlide = (currentSlide + 1) % slides.length;
-            slides[currentSlide].classList.add('active');
-        }, 2200);
-
-        // অস্ট্রেলিয়ান লাইভ কাউন্টার চেঞ্জ (সাইকোলজিক্যাল বুস্ট)
-        const statusText = document.getElementById('liveStatus');
-        const cities = ['Sydney', 'Melbourne', 'Brisbane', 'Perth', 'Adelaide'];
-        
-        setInterval(() => {
-            const randomCity = cities[Math.floor(Math.random() * cities.length)];
-            const randomCount = Math.floor(Math.random() * 8) + 8;
-            statusText.innerText = `${randomCity.toUpperCase()}: ${randomCount} Escorts Active Near You Right Now`;
-        }, 4000);
-
-        // বাটন ক্লিক ইভেন্ট
-        const btn = document.getElementById('ctaBtn');
-        const loaderWrapper = document.getElementById('loaderWrapper');
-
-        btn.addEventListener('click', (e) => {
-            e.preventDefault();
-            btn.classList.add('clicked');
-            btn.innerText = "CONNECTING...";
-            loaderWrapper.classList.add('buffer-active');
-
-            setTimeout(() => {
-                window.location.href = affiliateLink;
-            }, 800);
-        });
-    </script>
+    <div class="footer">© 2026 aux.funxcum.com — Australia — All rights reserved.</div>
+  </main>
 </body>
 </html>
