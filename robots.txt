@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://funxcum1.funxcum.com/sitemap.xml
